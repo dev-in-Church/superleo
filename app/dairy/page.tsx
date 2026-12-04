@@ -1,5 +1,5 @@
-import { DairyPage } from "@/components/storefront";
+import { DairyPage } from "@/components/dairy-page";
 
-export default function DairyManagementPage() {
+export default function Page() {
   return <DairyPage />;
 }

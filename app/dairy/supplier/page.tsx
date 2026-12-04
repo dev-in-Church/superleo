@@ -1,5 +1,5 @@
-import { SupplierDashboard } from "@/components/storefront";
+import { SupplierDashboard } from "@/components/supplier-dashboard";
 
-export default function SupplierPage() {
+export default function Page() {
   return <SupplierDashboard />;
 }

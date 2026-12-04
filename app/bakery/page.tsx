@@ -1,4 +1,4 @@
-import { BakeryPage } from "@/components/storefront";
+import { BakeryPage } from "@/components/bakery-page";
 
 export default function Page() {
   return <BakeryPage />;

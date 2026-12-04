@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { logoUrl } from "@/lib/brand";
 
 // Standalone page: nothing in the site links here, and search engines are told
 // not to index it. Share the URL (or a QR code) directly.
@@ -7,9 +8,6 @@ export const metadata: Metadata = {
   description: "SuperLeo Restaurant official food and beverage menu.",
   robots: { index: false, follow: false },
 };
-
-const LOGO =
-  "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/superleo-Qcna9ovPl4HLITmsrTIfNSJelc9ykc.png";
 
 type Item = { name: string; price: number };
 type Section = { id: string; title: string; short: string; items: Item[] };
@@ -28,9 +26,9 @@ const sections: Section[] = [
       { name: "Samosa", price: 10 },
       { name: "Tea (cup)", price: 30 },
       { name: "Tea (glass)", price: 20 },
-      { name: "Tea (ugarless)", price: 30 },
       { name: "Fresh Milk", price: 35 },
       { name: "Maziwa Mala", price: 40 },
+      { name: "Nofu", price: 30 },
       { name: "Soda (300ml)", price: 40 },
       { name: "Soda (500ml)", price: 70 },
       { name: "Fries (Chipo) Half", price: 50 },
@@ -73,7 +71,7 @@ export default function RestaurantMenuPage() {
       <header className="px-4 pb-6 pt-10 text-center sm:pt-14">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={LOGO}
+          src={logoUrl}
           alt="SuperLeo"
           className="mx-auto h-auto w-44 sm:w-56"
         />

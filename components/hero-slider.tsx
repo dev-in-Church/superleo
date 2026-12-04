@@ -13,7 +13,7 @@ type Banner = {
 
 const BANNERS: Banner[] = [
   { src: "/banners/banner-1.png", alt: "Banner 1", href: "/dairy" },
-  { src: "/banners/banner-2.png", alt: "Banner 2", href: "/dairy" },
+  { src: "/banners/banner-2.png", alt: "Banner 2" },
   { src: "/banners/banner-3.png", alt: "Banner 3" },
   // { src: "/banners/banner-4.jpg", alt: "Banner 4" },
 ];
@@ -24,7 +24,7 @@ const IMG_W = 2089;
 const IMG_H = 753;
 const INTERVAL_MS = 5000;
 
-export default function HeroSlider() {
+export function HeroSlider() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const touchStartX = useRef<number | null>(null);

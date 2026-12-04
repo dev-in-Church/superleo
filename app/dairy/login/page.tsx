@@ -1,5 +1,5 @@
-import { SupplierAuth } from "@/components/storefront";
+import { SupplierAuth } from "@/components/supplier-auth";
 
-export default function DairyLoginPage() {
+export default function Page() {
   return <SupplierAuth mode="login" />;
 }
